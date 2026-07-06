@@ -323,6 +323,25 @@ $long-description-lines: 8;
           margin: 0;
         }
       }
+
+      .playlist-tags-row {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .playlist-tag-badge {
+        display: inline-block;
+        max-width: 100%;
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        vertical-align: top;
+      }
+
+      .playlist-tag-more {
+        flex-shrink: 0;
+      }
     }
   }
 
