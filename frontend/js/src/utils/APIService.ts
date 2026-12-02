@@ -2463,7 +2463,9 @@ export default class APIService {
     searchQuery: string,
     musicbrainzID: string,
     count: number = 25,
-    offset: number = 0
+    offset: number = 0,
+    type?: "owned" | "collaborative",
+    tag?: string
   ): Promise<PlaylistTypeSearchResult> => {
     const url = new URL(
       `${this.APIBaseURI}/user/${encodeURIComponent(

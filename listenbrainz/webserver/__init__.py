@@ -59,6 +59,8 @@ def _get_meb_conn():
 
 db_conn = LocalProxy(_get_db_conn)
 listens_conn = LocalProxy(_get_listens_conn)
+# Backwards-compatible name used by playlist and collection database helpers.
+ts_conn = listens_conn
 meb_conn = LocalProxy(_get_meb_conn)
 
 

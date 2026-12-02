@@ -3,6 +3,7 @@ import { RouterProvider, createMemoryRouter } from "react-router";
 import { screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import PlaylistPage from "../../src/playlists/Playlist";
+import { MUSICBRAINZ_JSPF_PLAYLIST_EXTENSION } from "../../src/playlists/utils";
 import * as playlistPageProps from "../__mocks__/playlistPageProps.json";
 import {
   renderWithProviders,
